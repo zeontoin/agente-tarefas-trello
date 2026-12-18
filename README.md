@@ -26,7 +26,9 @@ Solução: na função adicionar_tarefa, o texto da data é convertido em data d
 Como testei: antes da correção, pedi ao agente a tarefa Estudar Python para o dia 26 e o card apareceu com vencimento em 25. Depois da correção, pedi revisar o README para o dia 27 e o card apareceu com vencimento em 27.
 Observação: ao testar, apareceu o erro 503 do Gemini (modelo com alta demanda). Ele é temporário e vem do serviço do Google, não do código.
 Evidência
-COLOQUE AQUI o print da conversa no adk web ao lado do quadro do Trello.
+
+![Conversa com o agente no adk web](print.jpeg)
+
 Estrutura
 • agenttaskmanager/agent.py: o agente e as ferramentas.
 • requirements.txt: dependências.
